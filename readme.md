@@ -4,6 +4,7 @@
 
 - [YC AI](https://blog.ycombinator.com/yc-ai/)
 - [AI/ML Reads](https://www.producthunt.com/posts/ai-ml-reads)
+- [IdeaHunter - AI research for finding demand-backed app and micro-SaaS ideas](https://ideahunter.today/)
 
 ## Growth
 
