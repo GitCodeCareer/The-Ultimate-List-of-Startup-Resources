@@ -70,6 +70,7 @@
 ## Product
 
 - [The Product Book - How to become a great product manager]()
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Contracting Work / Job Boards
 
